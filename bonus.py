@@ -4,6 +4,9 @@ def bonus(employees, departments):
     Dönüş: 0 = başarılı, 1 = liste(ler) boş,
            2 = maksimum satışlı departmanda eşleşen çalışan yok.
     """
+    if not employees or not departments:
+        return 1
+
     raise NotImplementedError
 
 
