@@ -10,6 +10,13 @@ def bonus(employees, departments):
     raise NotImplementedError
 
 
+def _zam_tutari(emp):
+    """Çalışanın maaşı >= 150000 veya kodu 'M' ise 1000, aksi hâlde 2000 döndürür."""
+    if emp["salary"] >= 150000 or emp["code"] == "M":
+        return 1000
+    return 2000
+
+
 def main():
     """Örnek çalışan ve departman verileriyle bonus fonksiyonunu çalıştırır."""
     employees = [
